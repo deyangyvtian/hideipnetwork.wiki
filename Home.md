@@ -1,0 +1,8 @@
+登录到cloudflare
+创建一个名为BARE的kv存储
+创建workers服务
+复制workers-bare.js里面的内容
+绑定kv到创建的服务
+clone或者fork本项目
+workers服务自定义域名并且开启cdn，然后替换到这里 config的BAREURL（一定要自定义域，workers在国内被干扰）
+将clone或者fork的项目部署到网站，首选github pages
